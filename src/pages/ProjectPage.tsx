@@ -68,10 +68,13 @@ import {
 import tbs from "../assets/tbs_1.png";
 import cfo from "../assets/cfo.png";
 import crm from "../assets/crm-tbs.png";
-import aiTextAnalyzer from "../assets/AI.png"
-import cineStreams from "../assets/cine.png"
-import salaryHive  from "../assets/salary_1.png"
-import weatherApp from "../assets/weather.png"
+import aiTextAnalyzer from "../assets/AI.png";
+import cineStreams from "../assets/cine.png";
+import salaryHive from "../assets/salary_1.png";
+import weatherApp from "../assets/weather.png";
+import madefresh from "../assets/madefresh.png";
+import resort from "../assets/resort.png";
+import ember from "../assets/ember.png";
 
 // --- YOUR ORIGINAL MOCK DATA, FORMATTED FOR THE NEW DESIGN ---
 const projectsData = [
@@ -210,6 +213,66 @@ const projectsData = [
     demoLink: null,
     codeLink: "https://github.com/Parthiban68/Weather_App",
   },
+  {
+    id: 8,
+    featured: false,
+    year: "2024",
+    title: "MadeFresh – Fresh Food Ordering Platform",
+    category: "Personal",
+    description:
+      "A modern food ordering platform designed to deliver a seamless meal discovery and online ordering experience. Features curated meal collections, interactive food menus, and an intuitive shopping experience with a focus on fresh ingredients and premium food presentation.",
+    stack: [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "React Router",
+      "Lucide Icons",
+    ],
+    image: madefresh,
+    demoLink: "https://madefresh.netlify.app/",
+    codeLink: "https://github.com/Parthiban68/Resturant-React",
+  },
+   {
+    id: 9,
+    featured: false,
+    year: "2024",
+    title: "Aurelia Reserve – Luxury Resort & Hospitality Website",
+    category: "Personal",
+    description:
+      "A premium hospitality website showcasing luxury accommodations and exclusive resort experiences along the Amalfi Coast. Designed with immersive visual storytelling, elegant layouts, interactive experiences, and responsive interfaces to create a refined digital booking experience.",
+    stack: [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "React Router",
+      "Lucide Icons",
+    ],
+    image: resort,
+    demoLink: "https://amalfiresort.netlify.app/",
+    codeLink: "https://github.com/Parthiban68/Hotel_UI",
+  },
+   {
+    id: 10,
+    featured: false,
+    year: "2024",
+    title: "EMBER – Restaurant & Food Experience Platform",
+    category: "Personal",
+    description:
+      "A cinematic restaurant website built to showcase signature dishes, culinary experiences, and premium food offerings. Features immersive food photography, interactive UI elements, dynamic content presentation, and responsive layouts to create an engaging digital dining experience.",
+    stack: [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "React Router",
+      "Lucide Icons",
+    ],
+    image: ember,
+    demoLink: "https://emberfood.netlify.app/",
+    codeLink: "https://github.com/Parthiban68/Food",
+  },
 ];
 
 export default function ProjectsPage() {
@@ -243,10 +306,11 @@ export default function ProjectsPage() {
           transition={{ duration: 0.5 }}
           className=" text-[#111] px-5 py-1.5 rounded-full text-sm font-semibold tracking-wide mb-8"
         >
-          {/* Works from 2022 – Present  */}<div className="flex items-center gap-3">
+          {/* Works from 2022 – Present  */}
+          <div className="flex items-center gap-3">
             <span className="w-3 h-3 rounded-full bg-emerald-500"></span>
             <span className="text-xs font-semibold tracking-[0.3em] text-gray-500 dark:text-gray-400 uppercase">
-               A Few Things Brewed & Built ☕
+              A Few Things Brewed & Built ☕
             </span>
           </div>
         </motion.div>
@@ -258,8 +322,9 @@ export default function ProjectsPage() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-6xl md:text-7xl font-[400] leading-[1.05] tracking-tight max-w-6xl mb-6 relative z-10 text-gray-900 dark:text-white"
         >
-          Crafting digital products with 
-          <br className="hidden md:block" />coffee & code.
+          Crafting digital products with
+          <br className="hidden md:block" />
+          coffee & code.
         </motion.h1>
 
         {/* Hand-drawn Annotation (Top Right) */}
